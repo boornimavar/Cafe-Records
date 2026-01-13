@@ -17,7 +17,7 @@ Cafe Up lists nearby cafés with useful details such as:
 - Opening and closing time
 - Address
 
-The goal is to help someone quickly decide **where to go**, without
+The goal is to help someone quickly decide where to go, without
 overloading them with unnecessary information.
 
 ## Future improvements
