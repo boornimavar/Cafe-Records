@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # README
 
 This README would normally document whatever steps are necessary to get the
@@ -22,3 +23,7 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+=======
+# Cafe
+cafe near dayspring technologies, bangalore
+>>>>>>> 2a774ea40671a13d2dffc81bf8615a92d4330371
