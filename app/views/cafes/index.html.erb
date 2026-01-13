@@ -1,0 +1,27 @@
+<div class="container">
+  <div class="header">
+    <h1>☕ Cafe Up</h1>
+    <%= link_to "＋ Add Cafe", new_cafe_path, class: "button" %>
+  </div>
+
+  <% @cafes.each do |cafe| %>
+    <div class="cafe-card">
+      <h3><%= cafe.name %></h3>
+
+      <div class="cafe-meta">
+        ⭐ <%= cafe.rating %> ·
+        <%= cafe.opening_time.strftime("%I:%M %p") %> –
+        <%= cafe.closing_time.strftime("%I:%M %p") %>
+      </div>
+
+      <div class="cafe-meta">
+        📍 <%= cafe.address %>
+      </div>
+
+      <%= button_to "Delete",
+            cafe_path(cafe),
+            method: :delete,
+            class: "button delete-button" %>
+    </div>
+  <% end %>
+</div>
