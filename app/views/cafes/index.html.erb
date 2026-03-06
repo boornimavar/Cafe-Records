@@ -1,9 +1,11 @@
 <div class="container">
   <div class="header">
     <h1>☕ Cafe Up</h1>
-    <%= link_to "＋ Add Cafe", new_cafe_path, class: "button" %>
+    <% if current_user&.admin? %>
+        <%= link_to "＋ Add Cafe", new_cafe_path, class: "button" %>
+    <% end %>
   </div>
-
+  <p><%= current_user.name %></p>
   <% @cafes.each do |cafe| %>
     <div class="cafe-card">
       <h3><%= cafe.name %></h3>
