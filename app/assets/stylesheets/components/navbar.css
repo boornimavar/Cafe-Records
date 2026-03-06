@@ -1,0 +1,24 @@
+
+header {
+  position: relative;
+  z-index: 100;
+  padding:20px;
+  background-color:white;
+
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+
+}
+
+nav .login-register{
+display:flex;
+ gap: 15px;
+}
+
+.login-register a{
+  border: 1px solid black;
+  padding: 5px;
+}

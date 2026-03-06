@@ -1,5 +1,8 @@
 Rails.application.routes.draw do
-  root "cafes#index"
+  get "users/new"
+  get "users/create"
+  get "home/index"
+  root "home#index"
   get "cafes/index"
   get "cafes/new"
   get "cafes/create"
