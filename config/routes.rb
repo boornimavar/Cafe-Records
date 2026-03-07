@@ -1,12 +1,14 @@
 Rails.application.routes.draw do
-  get "users/new"
-  get "users/create"
-  get "home/index"
+ get "/register", to: "users#new"
+post "/register", to: "users#create"
+
+get "/login", to: "sessions#new"
+post "/login", to: "sessions#create"
+delete "/logout", to: "sessions#destroy"
+
+get "/profile", to: "users#show"
   root "home#index"
-  get "cafes/index"
-  get "cafes/new"
-  get "cafes/create"
-  get "cafes/destroy"
+  
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
@@ -19,6 +21,7 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
-  resources :cafes, only: [:index, :new, :create, :destroy]
+  resources :cafes
+  resources :favorites, only: [:create, :destroy]
 end
 
