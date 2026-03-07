@@ -1,0 +1,21 @@
+<div class="profile">
+
+  <h1>Profile</h1>
+
+  <p>
+    <strong>Name:</strong>
+    <%= @user.name %>
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <%= @user.email %>
+  </p>
+
+  <h2>My Favorite Cafes</h2>
+
+<% current_user.favorite_cafes.each do |cafe| %>
+  <p><%= link_to cafe.name, cafe_path(cafe) %></p>
+<% end %>
+
+</div>

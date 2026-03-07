@@ -2,10 +2,11 @@
  @import "components/navbar";
 
 @import "pages/home";
-@import "pages/cafes";
+@import "pages/cafe";
 *{
     margin: 0;
     padding: 0;
+    color: white;
 }
 
 html, body{
@@ -14,8 +15,7 @@ html, body{
   width:100%;
   flex-direction:column;
   background-color:black;
-  /* justify-content: center; */
-  /* align-items: center; */
+  
 
 }
 

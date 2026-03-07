@@ -1,10 +1,20 @@
 class CafesController < ApplicationController
-  def index
-    @cafes = Cafe.all
+  before_action :require_login
+  before_action :require_admin, only: [:new, :create, :destroy]
+   def index
+    if params[:search].present?
+      @cafes = Cafe.where("area ILIKE ?", "%#{params[:search]}%")
+    else
+      @cafes = []
+    end
   end
 
   def new
     @cafe = Cafe.new
+  end
+
+  def show
+    @cafe = Cafe.find(params[:id])
   end
 
   def create
@@ -27,4 +37,9 @@ class CafesController < ApplicationController
   def cafe_params
     params.require(:cafe).permit(:name, :rating, :opening_time, :closing_time, :address)
   end
+
+
+def require_admin
+  redirect_to cafes_path unless current_user&.admin?
+end
 end

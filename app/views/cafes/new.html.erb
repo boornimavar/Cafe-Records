@@ -1,22 +1,23 @@
-<div class="container">
+<div class="cafe new">
   <form>
     <h2>✨ Add a Cafe</h2>
 
     <%= form_with model: @cafe, url: cafes_path do |f| %>
       <%= f.label :name %>
       <%= f.text_field :name %>
+      
+      <%= f.label :description %>
+      <%= f.text_field :description %>
 
-      <%= f.label :rating %>
-      <%= f.number_field :rating, step: 0.1 %>
-
-      <%= f.label :opening_time %>
-      <%= f.time_field :opening_time %>
-
-      <%= f.label :closing_time %>
-      <%= f.time_field :closing_time %>
 
       <%= f.label :address %>
       <%= f.text_field :address %>
+
+      <%= f.label :area %>
+      <%= f.text_field :area %>
+
+      <%= f.label :rating %>
+      <%= f.number_field :rating, step: 0.1 %>
 
       <%= f.submit "Create Cafe ☕" %>
     <% end %>

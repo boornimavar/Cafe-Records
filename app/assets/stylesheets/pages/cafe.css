@@ -1,0 +1,53 @@
+.cafe{
+    display:flex;
+    justify-content:center;  
+    margin-top:60px;         
+
+}
+
+.cafe form{
+    display:flex;
+    flex-direction:column;
+    width:400px;
+
+    padding:30px;
+    border:1px solid white;
+    background-color:#111;
+}
+
+.cafe form label{
+    margin-bottom:5px;
+}
+
+.cafe form input{
+    margin-bottom:20px;
+    padding:10px;
+    width:90%;
+}
+
+
+.cafe-all{
+   display:flex;
+    flex-direction:column;
+    gap:30px;
+    padding:30px;
+
+}
+
+.delete-button{
+color:black;
+}
+
+.cafe-card{
+    width:450px;
+}
+
+.cafe-meta{
+     margin-bottom:10px;         
+
+}
+
+.cafe-header{
+display:flex;
+    flex-direction: row;
+}
